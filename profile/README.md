@@ -1,12 +1,1 @@
-## Hi there 👋
-
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+<p><img src="https://raw.githubusercontent.com/ozu-ui/.github/main/profile/top.svg" alt="now blooming: ozu-ui" width="100%" align="top"><img src="https://raw.githubusercontent.com/ozu-ui/.github/main/profile/profile.svg" alt="ozu-ui: something is blooming" width="62.82%" align="top"><a href="https://github.com/orgs/ozu-ui/repositories"><img src="https://raw.githubusercontent.com/ozu-ui/.github/main/profile/code.svg" alt="repositories" width="3.76%" align="top"></a><a href="https://discord.com/users/416629233952096276"><img src="https://raw.githubusercontent.com/ozu-ui/.github/main/profile/discord.svg" alt="discord" width="3.76%" align="top"></a><a href="https://t.me/wsgozu"><img src="https://raw.githubusercontent.com/ozu-ui/.github/main/profile/telegram.svg" alt="telegram" width="3.76%" align="top"></a><a href="mailto:ozu@protocol.lat"><img src="https://raw.githubusercontent.com/ozu-ui/.github/main/profile/mail.svg" alt="email" width="3.76%" align="top"></a><img src="https://raw.githubusercontent.com/ozu-ui/.github/main/profile/end.svg" alt="" width="22.11%" align="top"><img src="https://raw.githubusercontent.com/ozu-ui/.github/main/profile/bottom.svg" alt="we build web apps, software and secure applications worldwide. Python, TypeScript, JavaScript, Rust, Go, MicroPython, Next.js, React, Svelte, FastAPI, uv, Bun, Elysia, Flask" width="100%" align="top"></p>
